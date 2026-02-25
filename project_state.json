@@ -1,0 +1,106 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectStateVersion": 3,
+  "summary": "Create a website similar to shreejisteelcorp.com - a steel corporation business website",
+  "architectural_notes": [
+    "Website project for steel corporation business",
+    "Reference site: shreejisteelcorp.com for design inspiration"
+  ],
+  "known_issues": [],
+  "isFixRequest": false,
+  "imageRequirements": "## Required Images\n- Hero banner image showing modern steel manufacturing facility with clean industrial aesthetic (hero-steel-facility.dim_1920x600.png)\n- Steel beams and structural products arranged professionally (product-steel-beams.dim_800x600.png)\n- Steel plates and sheets stacked in warehouse setting (product-steel-plates.dim_800x600.png)\n- Steel pipes and tubes display (product-steel-pipes.dim_800x600.png)\n- Manufacturing process showing steel production (service-manufacturing.dim_600x400.png)\n- Quality control and testing equipment (service-quality.dim_600x400.png)",
+  "existing_features": [
+    {
+      "id": "feature-create-a-professional-homepage-with-hero-section-featuring-company-tagline-and-call-to-action-button",
+      "title": "Create a professional homepage with hero section featuring company tagline and call-to-action button",
+      "reqIds": [
+        "REQ-1"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-navigation-menu-with-sections-for-home-about-us-products-services-and-contact",
+      "title": "Implement navigation menu with sections for Home, About Us, Products, Services, and Contact",
+      "reqIds": [
+        "REQ-2"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-an-about-us-section-describing-the-company-s-history-mission-and-values-in-the-steel-industry",
+      "title": "Create an About Us section describing the company's history, mission, and values in the steel industry",
+      "reqIds": [
+        "REQ-3"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-build-a-products-showcase-section-displaying-steel-product-categories-with-images-and-descriptions",
+      "title": "Build a Products showcase section displaying steel product categories with images and descriptions",
+      "reqIds": [
+        "REQ-4"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-a-services-section-highlighting-manufacturing-capabilities-and-quality-standards",
+      "title": "Implement a Services section highlighting manufacturing capabilities and quality standards",
+      "reqIds": [
+        "REQ-5"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-a-contact-page-with-company-contact-information-including-address-phone-and-email",
+      "title": "Create a Contact page with company contact information including address, phone, and email",
+      "reqIds": [
+        "REQ-6"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-a-contact-form-that-collects-name-email-phone-and-message-fields",
+      "title": "Add a contact form that collects name, email, phone, and message fields",
+      "reqIds": [
+        "REQ-7"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-design-the-website-with-an-industrial-professional-theme-appropriate-for-a-steel-manufacturing-company-using-strong-typography-metallic-color-accents-grays-silvers-dark-blues-and-clean-geometric-layouts-that-convey-strength-and-reliability",
+      "title": "Design the website with an industrial, professional theme appropriate for a steel manufacturing company, using strong typography, metallic color accents (grays, silvers, dark blues), and clean geometric layouts that convey strength and reliability",
+      "reqIds": [
+        "REQ-9"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-render-generated-images-for-steel-products-and-industrial-facilities-as-static-assets-from-frontend-public-assets-generated-directory",
+      "title": "Render generated images for steel products and industrial facilities as static assets from frontend/public/assets/generated directory",
+      "reqIds": [
+        "REQ-10"
+      ],
+      "version": 1
+    }
+  ],
+  "new_feature_requests": [
+    {
+      "id": "AR-1",
+      "summary": "Create a business website similar to shreejisteelcorp.com",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-9",
+      "summary": "Store contact form submissions in backend with fields for name, email, phone, message, and timestamp",
+      "reqIds": [
+        "REQ-8"
+      ],
+      "status": "pending"
+    }
+  ],
+  "gameProjectType": "none",
+  "projectName": "Shreeji Steel Corp Website",
+  "clarification_mode": "instant",
+  "clarification_rounds": 0
+}

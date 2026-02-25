@@ -1,0 +1,15 @@
+{
+  "frontend/src/App.tsx": "Main application component with TanStack Router setup, defining routes for Home and Contact pages with a shared Layout component containing Navigation and Footer.",
+  "frontend/src/components/Navigation.tsx": "Responsive navigation header with logo, desktop menu, mobile hamburger menu, and smooth scrolling to page sections.",
+  "frontend/src/components/Footer.tsx": "Footer component with company info, quick links, contact details, social media icons, and attribution with UTM tracking.",
+  "frontend/src/components/Hero.tsx": "Hero section with background image, company tagline, call-to-action buttons for quotes and viewing products.",
+  "frontend/src/components/AboutSection.tsx": "About section showcasing company features with icons, statistics, and company mission statement.",
+  "frontend/src/components/ProductsSection.tsx": "Products showcase displaying steel beams, plates, and pipes in a responsive grid with images and descriptions.",
+  "frontend/src/components/ServicesSection.tsx": "Services section highlighting manufacturing, quality control, delivery, and custom solutions with icons and images.",
+  "frontend/src/components/ContactForm.tsx": "Contact form component with validation, backend submission via React Query, and success feedback.",
+  "frontend/src/pages/Home.tsx": "Home page composing Hero, About, Products, and Services sections in a single scrollable layout.",
+  "frontend/src/pages/Contact.tsx": "Contact page displaying contact information cards and embedding the ContactForm component.",
+  "frontend/src/hooks/useQueries.ts": "React Query hook for fetching contact form submissions from the backend.",
+  "frontend/src/index.css": "Global styles with industrial steel-inspired OKLCH color system for light and dark modes featuring steel blues and grays.",
+  "frontend/tailwind.config.js": "Tailwind configuration with custom industrial color palette, Inter font family, and steel-themed design tokens."
+}

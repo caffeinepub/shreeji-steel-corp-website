@@ -1,0 +1,186 @@
+{
+  "kind": "build_request",
+  "title": "Create steel corporation business website",
+  "projectName": "Steel Corp",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "text": "Create a professional homepage with hero section featuring company tagline and call-to-action button",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-user-1"
+        ],
+        "quotes": [
+          "create a same website"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Homepage displays a prominent hero section",
+        "Hero section includes company name and tagline",
+        "Call-to-action button is visible and clickable"
+      ]
+    },
+    {
+      "id": "REQ-2",
+      "text": "Implement navigation menu with sections for Home, About Us, Products, Services, and Contact",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-user-1"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Navigation menu is visible on all pages",
+        "All menu items are clickable and navigate to correct sections",
+        "Navigation is responsive on mobile devices"
+      ]
+    },
+    {
+      "id": "REQ-3",
+      "text": "Create an About Us section describing the company's history, mission, and values in the steel industry",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-user-1"
+        ]
+      },
+      "acceptanceCriteria": [
+        "About Us section is accessible from navigation",
+        "Section displays company information clearly",
+        "Content is properly formatted and readable"
+      ]
+    },
+    {
+      "id": "REQ-4",
+      "text": "Build a Products showcase section displaying steel product categories with images and descriptions",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-user-1"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Product categories are displayed in a grid or card layout",
+        "Each product category shows an image and description",
+        "Layout is responsive across devices"
+      ]
+    },
+    {
+      "id": "REQ-5",
+      "text": "Implement a Services section highlighting manufacturing capabilities and quality standards",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-user-1"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Services section lists key offerings",
+        "Each service includes a brief description",
+        "Section uses appropriate icons or imagery"
+      ]
+    },
+    {
+      "id": "REQ-6",
+      "text": "Create a Contact page with company contact information including address, phone, and email",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-user-1"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Contact page displays complete contact details",
+        "Information is clearly formatted and easy to read",
+        "Page includes a contact form for inquiries"
+      ]
+    },
+    {
+      "id": "REQ-7",
+      "text": "Add a contact form that collects name, email, phone, and message fields",
+      "target": "both",
+      "source": {
+        "messageIds": [
+          "msg-user-1"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Form includes all required fields with proper validation",
+        "Form submits data to backend for storage",
+        "User receives confirmation after successful submission"
+      ]
+    },
+    {
+      "id": "REQ-8",
+      "text": "Store contact form submissions in backend with fields for name, email, phone, message, and timestamp",
+      "target": "backend",
+      "source": {
+        "messageIds": [
+          "msg-user-1"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Backend stores all form submissions with timestamp",
+        "Data persists across canister upgrades",
+        "Backend provides query method to retrieve submissions"
+      ]
+    },
+    {
+      "id": "REQ-9",
+      "text": "Design the website with an industrial, professional theme appropriate for a steel manufacturing company, using strong typography, metallic color accents (grays, silvers, dark blues), and clean geometric layouts that convey strength and reliability",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-user-1"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Visual design reflects industrial/manufacturing aesthetic",
+        "Color scheme uses professional metallic and neutral tones",
+        "Typography and layout convey professionalism and strength",
+        "Design is applied consistently across all pages"
+      ]
+    },
+    {
+      "id": "REQ-10",
+      "text": "Render generated images for steel products and industrial facilities as static assets from frontend/public/assets/generated directory",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-user-1"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Images are loaded from the correct static assets directory",
+        "Images display properly in product and hero sections",
+        "Images are optimized for web performance"
+      ]
+    }
+  ],
+  "constraints": [
+    "Must use React with TypeScript for frontend",
+    "Must use Motoko for backend",
+    "Must use Tailwind CSS for styling",
+    "All backend logic must be in a single actor"
+  ],
+  "nonGoals": [
+    "E-commerce functionality or online ordering",
+    "Real-time inventory management",
+    "Multi-language support",
+    "Customer authentication or user accounts",
+    "Integration with external steel industry databases"
+  ],
+  "imageRequirements": {
+    "required": [
+      "Hero banner image showing modern steel manufacturing facility with clean industrial aesthetic (hero-steel-facility.dim_1920x600.png)",
+      "Steel beams and structural products arranged professionally (product-steel-beams.dim_800x600.png)",
+      "Steel plates and sheets stacked in warehouse setting (product-steel-plates.dim_800x600.png)",
+      "Steel pipes and tubes display (product-steel-pipes.dim_800x600.png)",
+      "Manufacturing process showing steel production (service-manufacturing.dim_600x400.png)",
+      "Quality control and testing equipment (service-quality.dim_600x400.png)"
+    ],
+    "edits": []
+  }
+}
